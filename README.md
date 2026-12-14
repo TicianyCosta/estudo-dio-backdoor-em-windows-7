@@ -104,4 +104,4 @@ Documentação pública do Metasploit Framework, de uso educacional e profission
 Material de aula do curso e do professor responsável pelo laboratório.
 
 ## 10. Evidência da prática
-[resultado do estudo](resultado.png)
+![resultado do estudo](resultado.png)
