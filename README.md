@@ -102,3 +102,6 @@ MITRE ATT&CK, técnica T1566 (Phishing) e T1071 (Application Layer Protocol / C2
 Documentação pública do Metasploit Framework, de uso educacional e profissional em pentest.
 
 Material de aula do curso e do professor responsável pelo laboratório.
+
+## 10. Evidência da prática
+[resultado.png]
